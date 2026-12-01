@@ -19,7 +19,7 @@ install.packages(
 )
 ```
 
-Building the package from source requires R 4.2 or later, Rust 1.85 or later,
+Building the package from source requires R 4.2 or later, Rust 1.88 or later,
 Cargo, `xz`, and a working C/C++ toolchain.
 
 ## Classify occupations with SOCcerNET
